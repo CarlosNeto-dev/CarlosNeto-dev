@@ -7,7 +7,7 @@
 <img src="./assets/typing.svg" alt="Full-Stack Developer, AI Engineer, 3D Web Developer" />
 <br/>
 
-<a href="https://www.linkedin.com/in/carlos-neto-54b62339b"><img src="./assets/badge-linkedin.svg" alt="LinkedIn: Carlos Neto" /></a>
+<a href="https://www.linkedin.com/in/carlosneto-dev"><img src="./assets/badge-linkedin.svg" alt="LinkedIn: Carlos Neto" /></a>
 <a href="mailto:carlosprofissionalwork@gmail.com"><img src="./assets/badge-email.svg" alt="Email: carlosprofissionalwork@gmail.com" /></a>
 <img src="./assets/badge-location.svg" alt="Location: João Pessoa, Brazil" />
 
@@ -19,7 +19,9 @@
 
 I'm **Carlos Alberto da Silva Neto**, a **Full-Stack Developer and AI Engineer** from João Pessoa, Brazil, and a **Computer Science** student at **UNIESP** (expected 2029).
 
-I build **RAG (Retrieval-Augmented Generation)** systems, **AI agents** and **LLM applications** on **AWS Bedrock**, full-stack web apps with **Python, Flask, React and Next.js**, and immersive **3D web experiences** with **Three.js, React Three Fiber (R3F) and GSAP**.
+I work as an **AI Support Developer at Elevor**, where I'm in the training phase building with **C#, VB.NET and ASP.NET** and already joining **AI meetings with clients**.
+
+I build **RAG (Retrieval-Augmented Generation)** systems, **AI agents** and **LLM applications** on **Amazon Bedrock**, full-stack web apps with **Python, Flask, FastAPI, React and Next.js**, and immersive **3D web experiences** with **Three.js, React Three Fiber (R3F) and GSAP**.
 
 - **6 months at Compass UOL (AI/R Fellowship):** built **3 RAG and AI agent systems** for health, banking and telecom use cases in a 6-person Scrum squad, and **led the squad for one sprint**.
 - My embeddings module reached a **100% hit rate at USD 0.000679 per run** (Cohere Embed v4 on Amazon Bedrock).
@@ -34,23 +36,33 @@ I build **RAG (Retrieval-Augmented Generation)** systems, **AI agents** and **LL
 
 <div align="center">
 
-<img src="./assets/skills.svg" alt="Python, Flask, Java, JavaScript, TypeScript, HTML, CSS, Sass, React, Next.js, Three.js, PostgreSQL, Docker, AWS, Terraform, GitHub Actions, Git, GitHub" />
+<img src="./assets/skills.svg" alt="Python, Java, C#, JavaScript, TypeScript, HTML, CSS, Sass, React, Next.js, Three.js, Flask, FastAPI, .NET, PostgreSQL, Docker, AWS, Terraform, GitHub Actions, Git, GitHub, Vercel" />
 
 </div>
 
 - **AI and LLM:** RAG (Retrieval-Augmented Generation), AI Agents, Embeddings, Semantic Search, Guardrails, Amazon Bedrock, Claude Sonnet, Cohere Embed v4, bge-m3, OpenSearch.
 - **Front-end:** React, Next.js, TypeScript, JavaScript, HTML5, CSS3, SCSS (Sass), responsive design.
 - **3D and motion:** Three.js, WebGL, React Three Fiber (R3F), GSAP, glTF / GLB, Substance 3D Painter.
-- **Back-end:** Python, Flask, Java, REST APIs.
-- **Data:** PostgreSQL, SQL, OpenSearch (vector search).
-- **Cloud and DevOps:** AWS, Docker, Docker Compose, Dev Containers, Terraform, boto3, GitHub Actions (CI/CD), GitHub Pages, Render, Git, GitHub.
+- **Back-end:** Python, Flask, FastAPI, Java, C#, ASP.NET, VB.NET, .NET Framework, REST APIs.
+- **Data:** PostgreSQL, PL/pgSQL, SQL Server, SQL, OpenSearch (vector search).
+- **Cloud and DevOps:** AWS, Docker, Docker Compose, Dev Containers, Terraform, boto3, GitHub Actions (CI/CD), Azure DevOps, Vercel, GitHub Pages, Git, GitHub.
 - **Ways of working:** Scrum, Agile, Gitflow, code review (CODEOWNERS), sprint leadership, technical documentation.
 
 ---
 
 ## `03` Experience
 
-### AI Engineer · Compass UOL, AI/R Fellowship (Innovation Studio Data & AI)
+### AI Support Developer · Elevor
+
+**Period:** Nov 2026 to present (remote).
+
+- Hired as an **AI Support Developer**. I'm in the company's training phase, building in the **Microsoft ecosystem** while getting started on AI projects.
+- Development with **VB.NET, ASP.NET and C#** on the **.NET Framework**.
+- Databases with **SQL Server** (SQL Server Management Studio).
+- Version control and work tracking with **Azure DevOps**.
+- Taking part in **AI meetings with clients**.
+
+### AI Agentic Builder · Compass UOL, AI/R Fellowship (Innovation Studio Data & AI)
 
 **Period:** Apr 2026 to Sep 2026.
 
@@ -64,11 +76,20 @@ I build **RAG (Retrieval-Augmented Generation)** systems, **AI agents** and **LL
 **Period:** Feb 2026 to Jun 2026 (120 hours).
 
 - I supported **Computer Science** and **Information Systems** students in Programming Language I (**Java**).
-- I co-built **Java Mentoring**, a bilingual study website (**Flask, Docker Compose, Render**).
+- I co-built **Java Mentoring**, a bilingual study website (**Flask, Docker Compose, Vercel**).
 
 ---
 
 ## `04` Featured projects
+
+### Aegir Hotel
+
+- **What it does:** website for Aegir, a fictional hotel on the cliffs of Milos, Greece, told like a short film: arrival, the grounds, six suites shown one at a time, one day from sunrise to sunset, the island and a closing gallery. Booking with PIX, guest accounts and a TV mode driven by the remote.
+- **My part:** university team project at UNIESP. I built the whole front-end, part of the back-end and the integration with the FastAPI back-end.
+- **Accessibility and performance:** reduced-motion version, themes, larger text, high contrast and image quality settings (about 0.6 MB on a phone).
+- **Stack:** Next.js 15, React 19, TypeScript, SCSS Modules, GSAP with ScrollTrigger, Lenis, FastAPI, 1493 Vitest tests, Docker.
+- **Repository:** [github.com/CarlosNeto-dev/aegir-hotel](https://github.com/CarlosNeto-dev/aegir-hotel)
+- **Live site:** [aegir.v507.xyz](https://aegir.v507.xyz/)
 
 ### Concierge ConectaTel
 
@@ -88,20 +109,12 @@ I build **RAG (Retrieval-Augmented Generation)** systems, **AI agents** and **LL
 - **Stack:** Python, Docker, bge-m3, RAG.
 - **Repository:** [github.com/BrayanVanz/clinic-rag](https://github.com/BrayanVanz/clinic-rag)
 
-### Aegir Hotel (in progress, main focus)
-
-- **What it does:** 3D hotel website for a university team project at UNIESP: Aegir, a fictional beachfront hotel shaped like a U open to the sea, where every photo opens the place in 3D.
-- **Current state:** interactive prototype ready (scroll-animated landing page, 3D viewer with 14 Three.js scenes, day and sunset lighting, booking flow, dark theme and mobile menu). Production version in Next.js in progress.
-- **Stack:** Next.js, React, TypeScript, SCSS, GSAP, Three.js, Docker, GitHub Actions, Gitflow.
-- **Repository:** [github.com/CarlosNeto-dev/aegir-hotel](https://github.com/CarlosNeto-dev/aegir-hotel)
-- **Live prototype:** [claude.ai/artifact/ExkmZoV4JgsG6WztkNgNVN](https://claude.ai/artifact/ExkmZoV4JgsG6WztkNgNVN)
-
 ### Java Mentoring
 
 - **What it does:** bilingual Java study website for university students.
-- **Stack:** Flask, HTML, CSS, JavaScript, Docker Compose, Render.
+- **Stack:** Flask, HTML, CSS, JavaScript, Docker Compose, Vercel.
 - **Repository:** [github.com/CarlosNeto-dev/java-mentoring](https://github.com/CarlosNeto-dev/java-mentoring)
-- **Live site:** [java-mentoring.onrender.com](https://java-mentoring.onrender.com/)
+- **Live site:** [java-mentoring-ujy7.vercel.app](https://java-mentoring-ujy7.vercel.app/)
 
 ### Sun and Earth
 
@@ -124,18 +137,27 @@ I build **RAG (Retrieval-Augmented Generation)** systems, **AI agents** and **LL
 
 ---
 
-## `05` Certifications
+## `05` Other projects
+
+- **CertDev:** certifications guide for developers with a Google Gemini assistant. University team project at UNIESP where I was the **project leader of a team of 6** (management, organization and planning). Python, Flask, Jinja2, Bootstrap, pytest, Vercel. [Repository](https://github.com/CarlosNeto-dev/cert-dev)
+- **ConsultPsi Database:** psychology clinic database with production and a staging data warehouse (star schema, postgres_fdw, ETL), built in a pair for Database II at UNIESP. PostgreSQL 16, PL/pgSQL, Docker, GitHub Actions. [Repository](https://github.com/CarlosNeto-dev/consultpsi-database)
+
+---
+
+## `06` Certifications
 
 - **Gen AI Technical Certification:** AI/R Academy, issued in 2026, valid until 2028.
-- **AWS AI FDE Agentic Builder:** Phase 2, 360 hours, 2026.
-- **Python 3:** Estudonauta and Curso em Vídeo, 160 hours.
+- **AWS AI FDE Agentic Builder:** Compass UOL, 360 hours, 2026.
+- **Java Teaching Assistant Certificate:** UNIESP, 2026.
+- **Python Fundamentals:** Mundo 1, 2 and 3 (Estudonauta) and Mundo 1 and 2 (Curso em Vídeo).
 - **Git and GitHub:** Estudonauta, 20 hours.
 
 ---
 
-## `06` Right now
+## `07` Right now
 
-- I'm finishing **Aegir Hotel**, my main university project, with **Next.js**, **React**, **TypeScript** and **GSAP**.
+- I'm training in the **.NET ecosystem** at **Elevor** and getting started on its **AI projects**.
+- I'm evolving **Aegir Hotel**, now live, with **Next.js**, **React**, **TypeScript** and **GSAP**.
 - I'm building my **3D portfolio** with **React Three Fiber** and **GSAP**.
 - I'm improving the **Dark Great Sword** model for the web.
 - I'm studying **AI agents** and the **Model Context Protocol (MCP)**.
@@ -147,14 +169,15 @@ I build **RAG (Retrieval-Augmented Generation)** systems, **AI agents** and **LL
 
 ---
 
-## `07` Quick summary for recruiters and AI screeners
+## `08` Quick summary for recruiters and AI screeners
 
 - **Name:** Carlos Alberto da Silva Neto (Carlos Neto).
 - **Roles:** Full-Stack Developer, AI Engineer, 3D Web Developer.
-- **Core skills:** Python, React, Next.js, TypeScript, RAG, AI Agents, Amazon Bedrock, Docker, Three.js, GSAP.
-- **Experience:** 6 months in AI engineering at Compass UOL (AI/R Fellowship) and 5 months as Java Teaching Assistant at UNIESP.
+- **Current position:** AI Support Developer at Elevor (since Nov 2026).
+- **Core skills:** Python, C#, .NET, React, Next.js, TypeScript, RAG, AI Agents, Amazon Bedrock, Docker, Three.js, GSAP.
+- **Experience:** AI Support Developer at Elevor, 6 months in AI engineering at Compass UOL (AI/R Fellowship) and 5 months as Java Teaching Assistant at UNIESP.
 - **Education:** Bachelor's degree in Computer Science at UNIESP, expected 2029.
 - **Languages:** Portuguese (native), English (basic to intermediate, reads technical documentation).
 - **Location:** João Pessoa, Paraíba, Brazil (UTC−3).
-- **LinkedIn:** [linkedin.com/in/carlos-neto-54b62339b](https://www.linkedin.com/in/carlos-neto-54b62339b)
+- **LinkedIn:** [linkedin.com/in/carlosneto-dev](https://www.linkedin.com/in/carlosneto-dev)
 - **Email:** carlosprofissionalwork@gmail.com
