@@ -4,9 +4,7 @@
 
 <img src="assets/cards/hero.svg" width="100%" alt="Carlos Neto: Full-Stack Developer, AI Engineer and 3D Web Developer from João Pessoa, Brazil. AI Support Developer at Elevor and Computer Science student at UNIESP.">
 
-<a href="https://www.linkedin.com/in/carlosneto-dev"><img src="assets/cards/button-linkedin.svg" height="40" alt="LinkedIn: Carlos Neto"></a>
-<a href="mailto:carlosprofissionalwork@gmail.com"><img src="assets/cards/button-email.svg" height="40" alt="Email: carlosprofissionalwork@gmail.com"></a>
-<a href="https://github.com/CarlosNeto-dev?tab=repositories"><img src="assets/cards/button-repos.svg" height="40" alt="All repositories of CarlosNeto-dev"></a>
+<a href="https://www.linkedin.com/in/carlosneto-dev"><img src="assets/cards/button-linkedin.svg" width="33.33%" alt="LinkedIn: Carlos Neto"></a><a href="mailto:carlosprofissionalwork@gmail.com"><img src="assets/cards/button-email.svg" width="33.33%" alt="Email: carlosprofissionalwork@gmail.com"></a><a href="https://github.com/CarlosNeto-dev?tab=repositories"><img src="assets/cards/button-repos.svg" width="33.33%" alt="All repositories of CarlosNeto-dev"></a>
 
 <img src="assets/cards/about.svg" width="100%" alt="About me: Full-Stack Developer and AI Engineer from João Pessoa, Brazil, and a Computer Science student at UNIESP (expected 2029). I build RAG systems, AI agents and LLM applications on Amazon Bedrock, full-stack web apps with Python, React and Next.js, and immersive 3D web experiences with Three.js, React Three Fiber and GSAP. I learn from official documentation, practice by building projects and I'm always open to learning new technologies. I'm not a genius, but with effort and dedication, I can become one.">
 
@@ -34,8 +32,10 @@
 
 </div>
 
+<br>
+
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glyphs/yggdrasil-dark.svg"><img src="assets/glyphs/yggdrasil-light.svg" height="18" alt=""></picture> <sub>Plain-text profile · for recruiters, search engines and AI screeners</sub></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glyphs/yggdrasil-dark.svg"><img align="absmiddle" src="assets/glyphs/yggdrasil-light.svg" height="18" alt=""></picture> Plain-text profile · for recruiters, search engines and AI screeners</summary>
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/glyphs/yggdrasil-dark.svg"><img src="assets/glyphs/yggdrasil-light.svg" height="22" alt=""></picture> Quick summary for recruiters and AI screeners
 
@@ -51,7 +51,7 @@ LinkedIn: [linkedin.com/in/carlosneto-dev](https://www.linkedin.com/in/carlosnet
 Email: carlosprofissionalwork@gmail.com
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glyphs/eye-dark.svg"><img src="assets/glyphs/eye-light.svg" height="20" alt=""></picture> <b>About me</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glyphs/eye-dark.svg"><img align="absmiddle" src="assets/glyphs/eye-light.svg" height="20" alt=""></picture> <b>About me</b></summary>
 
 I'm Carlos Alberto da Silva Neto, a Full-Stack Developer and AI Engineer from João Pessoa, Brazil, and a Computer Science student at UNIESP (expected 2029).
 
@@ -69,7 +69,7 @@ I build RAG (Retrieval-Augmented Generation) systems, AI agents and LLM applicat
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glyphs/well-dark.svg"><img src="assets/glyphs/well-light.svg" height="20" alt=""></picture> <b>Tech stack</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glyphs/well-dark.svg"><img align="absmiddle" src="assets/glyphs/well-light.svg" height="20" alt=""></picture> <b>Tech stack</b></summary>
 
 AI and LLM: RAG (Retrieval-Augmented Generation), AI Agents, Embeddings, Semantic Search, Guardrails, Amazon Bedrock, Claude Sonnet, Cohere Embed v4, bge-m3, OpenSearch.\
 Front-end: React, Next.js, TypeScript, JavaScript, HTML5, CSS3, SCSS (Sass), responsive design.\
@@ -82,7 +82,7 @@ Ways of working: Scrum, Agile, Gitflow, code review (CODEOWNERS), sprint leaders
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glyphs/feather-dark.svg"><img src="assets/glyphs/feather-light.svg" height="20" alt=""></picture> <b>Experience</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glyphs/feather-dark.svg"><img align="absmiddle" src="assets/glyphs/feather-light.svg" height="20" alt=""></picture> <b>Experience</b></summary>
 
 ### AI Support Developer · Elevor
 Period: Nov 2026 to present (remote).\
@@ -107,7 +107,7 @@ Period: Feb 2026 to Jun 2026 (120 hours).
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glyphs/anvil-dark.svg"><img src="assets/glyphs/anvil-light.svg" height="20" alt=""></picture> <b>Featured projects</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glyphs/anvil-dark.svg"><img align="absmiddle" src="assets/glyphs/anvil-light.svg" height="20" alt=""></picture> <b>Featured projects</b></summary>
 
 ### Aegir Hotel
 What it does: website for Aegir, a fictional hotel on the cliffs of Milos, Greece, told like a short film: arrival, the grounds, six suites shown one at a time, one day from sunrise to sunset, the island and a closing gallery. Booking with PIX, guest accounts and a TV mode driven by the remote.\
@@ -161,7 +161,7 @@ ConsultPsi Database: psychology clinic database with production and a staging da
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glyphs/laurel-dark.svg"><img src="assets/glyphs/laurel-light.svg" height="20" alt=""></picture> <b>Certifications</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glyphs/laurel-dark.svg"><img align="absmiddle" src="assets/glyphs/laurel-light.svg" height="20" alt=""></picture> <b>Certifications</b></summary>
 
 Gen AI Technical Certification: AI/R Academy, issued in 2026, valid until 2028.\
 AWS AI FDE Agentic Builder: Compass UOL, 360 hours, 2026.\
@@ -172,7 +172,7 @@ Git and GitHub: Estudonauta, 20 hours.
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glyphs/janus-dark.svg"><img src="assets/glyphs/janus-light.svg" height="20" alt=""></picture> <b>Right now</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glyphs/janus-dark.svg"><img align="absmiddle" src="assets/glyphs/janus-light.svg" height="20" alt=""></picture> <b>Right now</b></summary>
 
 - I'm training in the .NET ecosystem at Elevor and getting started on its AI projects.
 - I'm evolving Aegir Hotel, now live, with Next.js, React, TypeScript and GSAP.

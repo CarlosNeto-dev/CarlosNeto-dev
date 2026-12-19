@@ -462,13 +462,20 @@ def card_hero(d):
     return c
 
 
-def card_button(btn):
+def card_button(btn, i, n):
+    """One of the link buttons under the hero. The README shows them side by side, each at
+    1/n of the width, so together they line up exactly with the edges of the cards."""
+    tw, gap, h = W / n, 8, 48
+    pw = (W - gap * (n - 1)) / n           # width of the pill itself
+    px = i * (pw + gap) - i * tw           # where the pill starts inside this tile
+    c = Card(round(tw, 2), h, btn["label"], frame=False)
+    c.add(f'<rect x="{px + 0.5:.2f}" y="2.5" width="{pw - 1:.2f}" height="{h - 5}" rx="{(h - 5) / 2}" '
+          f'fill="{C["card"]}" stroke="{C["line2"]}"/>')
     size = 13
-    w = int(text_width(btn["label"], "sansm", size) + 66)
-    c = Card(w, 44, btn["label"], frame=False)
-    c.add(f'<rect x="2.5" y="2.5" width="{w - 5}" height="39" rx="19.5" fill="{C["card"]}" stroke="{C["line2"]}"/>')
-    icon(c, btn["icon"], 20, 14, 16, C["text2"], fill=btn["icon"] == "linkedin")
-    c.text(44, 26.5, btn["label"], "sansm", size, C["text"])
+    lw = text_width(btn["label"], "sansm", size)
+    x0 = px + (pw - (16 + 10 + lw)) / 2    # icon + gap + label, centred in the pill
+    icon(c, btn["icon"], x0, h / 2 - 8, 16, C["text2"], fill=btn["icon"] == "linkedin")
+    c.text(x0 + 26, h / 2 + 4.5, btn["label"], "sansm", size, C["text"])
     return c
 
 
@@ -939,8 +946,8 @@ def main():
         "stats": card_stats(d),
         "footer": card_footer(d),
     }
-    for b in d["buttons"]:
-        cards[f"button-{b['slug']}"] = card_button(b)
+    for i, b in enumerate(d["buttons"]):
+        cards[f"button-{b['slug']}"] = card_button(b, i, len(d["buttons"]))
     for i, p in enumerate(d["projects"], 1):
         cards[f"project-{p['slug']}"] = card_project(p, i)
     for name, card in cards.items():
