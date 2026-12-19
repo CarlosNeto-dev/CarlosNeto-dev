@@ -321,34 +321,34 @@
     ]
   },
   "stats": {
-    "contributions": 949,
+    "contributions": 946,
     "repos": 10,
     "stars": 1,
     "followers": 25,
     "languages": [
       {
         "name": "TypeScript",
-        "share": 0.2
+        "share": 0.673
+      },
+      {
+        "name": "SCSS",
+        "share": 0.182
       },
       {
         "name": "HTML",
-        "share": 0.2
-      },
-      {
-        "name": "Python",
-        "share": 0.15
-      },
-      {
-        "name": "JavaScript",
-        "share": 0.15
-      },
-      {
-        "name": "PLpgSQL",
-        "share": 0.15
+        "share": 0.05
       },
       {
         "name": "CSS",
-        "share": 0.15
+        "share": 0.037
+      },
+      {
+        "name": "Python",
+        "share": 0.031
+      },
+      {
+        "name": "Other",
+        "share": 0.027
       }
     ],
     "updated": "2026-12-19"
