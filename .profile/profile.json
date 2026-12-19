@@ -1,0 +1,465 @@
+{
+  "login": "CarlosNeto-dev",
+  "name": "Carlos Neto",
+  "meta": "CARLOSNETO-DEV  ·  JOÃO PESSOA, BRAZIL",
+  "role": "Full-Stack Developer · AI Engineer · 3D Web Developer",
+  "typing": [
+    "Building RAG systems and AI agents",
+    "Crafting immersive 3D web with Three.js",
+    "AI Support Developer at Elevor"
+  ],
+  "meta_row": [
+    {
+      "label": "NOW",
+      "value": "AI Support Developer @ Elevor"
+    },
+    {
+      "label": "STUDY",
+      "value": "Computer Science @ UNIESP"
+    },
+    {
+      "label": "BASE",
+      "value": "João Pessoa, Brazil (UTC−3)"
+    }
+  ],
+  "buttons": [
+    {
+      "slug": "linkedin",
+      "icon": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/carlosneto-dev"
+    },
+    {
+      "slug": "email",
+      "icon": "mail",
+      "label": "Email",
+      "url": "mailto:carlosprofissionalwork@gmail.com"
+    },
+    {
+      "slug": "repos",
+      "icon": "book",
+      "label": "All repositories",
+      "url": "https://github.com/CarlosNeto-dev?tab=repositories"
+    }
+  ],
+  "about": {
+    "lines": [
+      "Full-Stack Developer and AI Engineer from João Pessoa, Brazil, and a Computer Science student at UNIESP (expected 2029).",
+      "I build RAG systems, AI agents and LLM applications on Amazon Bedrock, full-stack web apps with Python, React and Next.js, and immersive 3D web experiences with Three.js, React Three Fiber and GSAP.",
+      "I learn from official documentation, practice by building projects and I'm always open to learning new technologies."
+    ],
+    "quote": "“I'm not a genius, but with effort and dedication, I can become one.”"
+  },
+  "experience": [
+    {
+      "role": "AI Support Developer",
+      "org": "Elevor",
+      "period": "NOV 2026 — PRESENT · REMOTE",
+      "current": true,
+      "bullets": [
+        "Training phase in the Microsoft ecosystem: VB.NET, ASP.NET and C# on .NET Framework.",
+        "Databases with SQL Server; work tracking with Azure DevOps.",
+        "Taking part in AI meetings with clients."
+      ]
+    },
+    {
+      "role": "AI Agentic Builder",
+      "org": "Compass UOL · AI/R Fellowship",
+      "period": "APR 2026 — SEP 2026",
+      "current": false,
+      "bullets": [
+        "Embeddings module (Cohere Embed v4): 100% hit rate at USD 0.000679 per run.",
+        "Grounded answers and a semantic guardrail with Claude Sonnet on Amazon Bedrock.",
+        "Clinical RAG: built the Docker infrastructure, chose bge-m3 and led the squad for one sprint.",
+        "Bootcamp: technical grade 90.9/100, individual challenge 91.6%."
+      ]
+    },
+    {
+      "role": "Java Teaching Assistant",
+      "org": "UNIESP",
+      "period": "FEB 2026 — JUN 2026 · 120 H",
+      "current": false,
+      "bullets": [
+        "Supported CS and Information Systems students in Programming Language I (Java).",
+        "Co-built Java Mentoring, a bilingual study website."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "aegir-hotel",
+      "name": "Aegir Hotel",
+      "desc": "Cinematic hotel website on the cliffs of Milos: six suites, PIX booking, guest accounts and a TV mode.",
+      "stack": [
+        "Next.js",
+        "React",
+        "GSAP",
+        "FastAPI"
+      ],
+      "status": "LIVE",
+      "url": "https://github.com/CarlosNeto-dev/aegir-hotel",
+      "site": "aegir.v507.xyz",
+      "logo": "aegir-logo"
+    },
+    {
+      "slug": "concierge-conectatel",
+      "name": "Concierge ConectaTel",
+      "desc": "RAG concierge for a telecom company. My embeddings module: 100% hit rate at USD 0.000679/run.",
+      "stack": [
+        "Bedrock",
+        "Cohere Embed v4",
+        "OpenSearch"
+      ],
+      "status": "SQUAD",
+      "url": "https://github.com/Squad-3-Fellowship/concierge-conectaltel",
+      "figure": "caduceus"
+    },
+    {
+      "slug": "pix-support",
+      "name": "Pix Support Assistant",
+      "desc": "Banking support triage with grounded answers and a guardrail.",
+      "stack": [
+        "Bedrock",
+        "Claude Sonnet",
+        "boto3"
+      ],
+      "status": "SQUAD",
+      "url": "https://github.com/Squad-3-Fellowship/aws-bank-triage-challenge",
+      "figure": "owl"
+    },
+    {
+      "slug": "clinical-rag",
+      "name": "Clinical RAG",
+      "desc": "Question answering over clinical documents. I built the Docker infrastructure and chose bge-m3.",
+      "stack": [
+        "Python",
+        "Docker",
+        "bge-m3"
+      ],
+      "status": "SQUAD",
+      "url": "https://github.com/BrayanVanz/clinic-rag",
+      "figure": "asclepius"
+    },
+    {
+      "slug": "java-mentoring",
+      "name": "Java Mentoring",
+      "desc": "Bilingual Java study website for university students, co-built as a teaching assistant.",
+      "stack": [
+        "Flask",
+        "Docker Compose",
+        "Vercel"
+      ],
+      "status": "LIVE",
+      "url": "https://github.com/CarlosNeto-dev/java-mentoring",
+      "site": "java-mentoring-ujy7.vercel.app",
+      "figure": "lamp"
+    },
+    {
+      "slug": "sun-and-earth",
+      "name": "Sun and Earth",
+      "desc": "Interactive 3D scene of the Sun and the Earth, with a responsive camera.",
+      "stack": [
+        "Three.js",
+        "WebGL"
+      ],
+      "status": "LIVE",
+      "url": "https://github.com/CarlosNeto-dev/sun-and-earth",
+      "site": "carlosneto-dev.github.io",
+      "figure": "helios"
+    }
+  ],
+  "projects_more": [
+    {
+      "name": "CertDev",
+      "desc": "Certifications guide with a Gemini assistant; I led a team of 6."
+    },
+    {
+      "name": "ConsultPsi Database",
+      "desc": "Psychology clinic database with a staging data warehouse (star schema, postgres_fdw, ETL)."
+    },
+    {
+      "name": "JavaScript Playground",
+      "desc": "My first web project: run JavaScript examples in the browser."
+    },
+    {
+      "name": "Dark Great Sword",
+      "desc": "PBR 3D model for real-time web rendering (in progress)."
+    }
+  ],
+  "stack": [
+    {
+      "group": "AI & LLM",
+      "items": [
+        "RAG",
+        "AI Agents",
+        "Embeddings",
+        "Guardrails",
+        "Amazon Bedrock",
+        "Claude Sonnet",
+        "Cohere Embed v4",
+        "bge-m3",
+        "OpenSearch"
+      ]
+    },
+    {
+      "group": "Front-end",
+      "items": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "SCSS"
+      ]
+    },
+    {
+      "group": "3D & motion",
+      "items": [
+        "Three.js",
+        "WebGL",
+        "React Three Fiber",
+        "GSAP",
+        "glTF / GLB",
+        "Substance 3D Painter"
+      ]
+    },
+    {
+      "group": "Back-end",
+      "items": [
+        "Python",
+        "Flask",
+        "FastAPI",
+        "Java",
+        "C#",
+        "ASP.NET",
+        "VB.NET",
+        ".NET Framework",
+        "REST APIs"
+      ]
+    },
+    {
+      "group": "Data",
+      "items": [
+        "PostgreSQL",
+        "PL/pgSQL",
+        "SQL Server",
+        "SQL",
+        "OpenSearch"
+      ]
+    },
+    {
+      "group": "Cloud & DevOps",
+      "items": [
+        "AWS",
+        "Docker",
+        "Docker Compose",
+        "Dev Containers",
+        "Terraform",
+        "boto3",
+        "GitHub Actions",
+        "Azure DevOps",
+        "Vercel"
+      ]
+    },
+    {
+      "group": "Ways of working",
+      "items": [
+        "Scrum",
+        "Agile",
+        "Gitflow",
+        "Code review",
+        "Sprint leadership",
+        "Technical docs"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Gen AI Technical Certification",
+      "issuer": "AI/R Academy",
+      "detail": "2026 · valid until 2028"
+    },
+    {
+      "name": "AWS AI FDE Agentic Builder",
+      "issuer": "Compass UOL",
+      "detail": "360 h · 2026"
+    },
+    {
+      "name": "Java Teaching Assistant Certificate",
+      "issuer": "UNIESP",
+      "detail": "2026"
+    },
+    {
+      "name": "Python Fundamentals",
+      "issuer": "Estudonauta · Curso em Vídeo",
+      "detail": "Mundos 1–3 / 1–2"
+    },
+    {
+      "name": "Git and GitHub",
+      "issuer": "Estudonauta",
+      "detail": "20 h"
+    }
+  ],
+  "now": {
+    "current": [
+      "Training in the .NET ecosystem at Elevor and starting on its AI projects.",
+      "Evolving Aegir Hotel, now live, with Next.js, React, TypeScript and GSAP.",
+      "Building my 3D portfolio with React Three Fiber and GSAP.",
+      "Improving the Dark Great Sword model for the web.",
+      "Studying AI agents and the Model Context Protocol (MCP)."
+    ],
+    "next": [
+      {
+        "name": "Anchor Desk",
+        "desc": "Yacht website redesign with a contact form and an admin panel."
+      },
+      {
+        "name": "Nox Sword Retrieval",
+        "desc": "RAG system combined with an immersive 3D WebGL experience."
+      }
+    ]
+  },
+  "stats": {
+    "contributions": 949,
+    "repos": 10,
+    "stars": 1,
+    "followers": 25,
+    "languages": [
+      {
+        "name": "TypeScript",
+        "share": 0.2
+      },
+      {
+        "name": "HTML",
+        "share": 0.2
+      },
+      {
+        "name": "Python",
+        "share": 0.15
+      },
+      {
+        "name": "JavaScript",
+        "share": 0.15
+      },
+      {
+        "name": "PLpgSQL",
+        "share": 0.15
+      },
+      {
+        "name": "CSS",
+        "share": 0.15
+      }
+    ],
+    "updated": "2026-12-19"
+  },
+  "footer": {
+    "line": "Plain-text profile below, for recruiters, search engines and AI screeners."
+  },
+  "stack_icons": [
+    {
+      "group": "AI & Data",
+      "tools": [
+        {
+          "name": "Claude",
+          "icon": "claude"
+        },
+        {
+          "name": "OpenSearch",
+          "icon": "opensearch"
+        },
+        {
+          "name": "PostgreSQL",
+          "icon": "postgresql"
+        }
+      ]
+    },
+    {
+      "group": "Web & 3D",
+      "tools": [
+        {
+          "name": "React",
+          "icon": "react"
+        },
+        {
+          "name": "Next.js",
+          "icon": "nextdotjs"
+        },
+        {
+          "name": "TypeScript",
+          "icon": "typescript"
+        },
+        {
+          "name": "JavaScript",
+          "icon": "javascript"
+        },
+        {
+          "name": "HTML5",
+          "icon": "html5"
+        },
+        {
+          "name": "CSS",
+          "icon": "css"
+        },
+        {
+          "name": "Sass",
+          "icon": "sass"
+        },
+        {
+          "name": "Three.js",
+          "icon": "threedotjs"
+        }
+      ]
+    },
+    {
+      "group": "Back-end",
+      "tools": [
+        {
+          "name": "Python",
+          "icon": "python"
+        },
+        {
+          "name": "Flask",
+          "icon": "flask"
+        },
+        {
+          "name": "FastAPI",
+          "icon": "fastapi"
+        },
+        {
+          "name": ".NET",
+          "icon": "dotnet"
+        }
+      ]
+    },
+    {
+      "group": "Cloud & DevOps",
+      "tools": [
+        {
+          "name": "Docker",
+          "icon": "docker"
+        },
+        {
+          "name": "Terraform",
+          "icon": "terraform"
+        },
+        {
+          "name": "GitHub Actions",
+          "icon": "githubactions"
+        },
+        {
+          "name": "Vercel",
+          "icon": "vercel"
+        },
+        {
+          "name": "Git",
+          "icon": "git"
+        },
+        {
+          "name": "GitHub",
+          "icon": "github"
+        }
+      ]
+    }
+  ]
+}
