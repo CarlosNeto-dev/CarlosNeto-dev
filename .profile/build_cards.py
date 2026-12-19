@@ -690,13 +690,6 @@ def card_stack(d):
             sweep(c, PAD, W - PAD, y + 0.5, 0.15 + gi * 0.3)
         y = top + ((len(g["tools"]) + cols - 1) // cols) * row_h + 4
     c.h = y + 16
-    # a band of light scanning down the armory, slowly, forever
-    c.defs.append(f'<clipPath id="scanclip"><rect x="1" y="120" width="{W - 2}" height="{c.h - 121:.0f}" rx="13"/></clipPath>'
-                  f'<linearGradient id="scang" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{C["accent"]}" stop-opacity="0"/>'
-                  f'<stop offset=".5" stop-color="{C["accent"]}" stop-opacity=".07"/><stop offset="1" stop-color="{C["accent"]}" stop-opacity="0"/></linearGradient>')
-    c.css.append(f"@keyframes scan{{from{{transform:translateY(0)}}to{{transform:translateY({c.h:.0f}px)}}}}"
-                 ".scan{animation:scan 7s cubic-bezier(.45,0,.55,1) 1.5s infinite}")
-    c.parts.insert(0, f'<g clip-path="url(#scanclip)"><rect class="scan" x="0" y="-60" width="{W}" height="90" fill="url(#scang)"/></g>')
     return c
 
 
@@ -743,7 +736,8 @@ def card_now(d):
             unveil(c, PAD + 22, y + li * 21, text_width(ln, "sans", 14), 14, 0.4 + i * 0.45 + li * 0.2)
         y += len(lines) * 21 + 11
     y += 18
-    binary_band(c, PAD, y - 26, W - PAD * 2, seed=6, speed=30, opacity=0.3)
+    c.line(PAD, y - 8.5, W - PAD, y - 8.5)
+    sweep(c, PAD, W - PAD, y - 8.5, 1.2)
     c.open()
     c.text(PAD, y + 16, "NEXT UP", "mono", 10.5, C["text3"], spacing=1.8)
     c.close()
